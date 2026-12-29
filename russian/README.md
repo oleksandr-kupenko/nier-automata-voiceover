@@ -4,7 +4,7 @@
 
 Русские голоса звучат поверх оригинальных английских. Оригинал тихо слышно, поэтому интонация актёров сохраняется. Озвучено 4609 реплик и 126 катсцен.
 
-**Примеры:** [2B и 9S](https://github.com/oleksandr-kupenko/nier-automata-voiceover/raw/main/samples/ru-2b-9s.mp3) · [A2 и Под 042](https://github.com/oleksandr-kupenko/nier-automata-voiceover/raw/main/samples/ru-a2-pod042.mp3)
+**Примеры:** [послушать 2B, 9S, A2 и Пода 042](https://oleksandr-kupenko.github.io/nier-automata-voiceover/#ru)
 
 ## Что нужно
 

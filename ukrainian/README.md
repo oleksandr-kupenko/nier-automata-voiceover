@@ -4,7 +4,7 @@
 
 Українські голоси звучать поверх оригінальних англійських. Оригінал тихо чути, тому інтонація акторів зберігається. Озвучено 4611 реплік і 126 катсцен.
 
-**Приклади:** [2B і 9S](https://github.com/oleksandr-kupenko/nier-automata-voiceover/raw/main/samples/uk-2b-9s.mp3) · [A2 і Под 042](https://github.com/oleksandr-kupenko/nier-automata-voiceover/raw/main/samples/uk-a2-pod042.mp3)
+**Приклади:** [послухати 2B, 9S, A2 і Пода 042](https://oleksandr-kupenko.github.io/nier-automata-voiceover/#uk)
 
 ## Що потрібно
 

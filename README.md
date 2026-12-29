@@ -7,12 +7,7 @@ AI voice-over for the PC (Steam) version of NieR:Automata. The new voices play *
 | Ukrainian / Українська | [ukrainian/README.md](ukrainian/README.md) | [NieR_UA_Voice.zip](https://github.com/oleksandr-kupenko/nier-automata-voiceover/releases/latest/download/NieR_UA_Voice.zip) |
 | Russian / Русский | [russian/README.md](russian/README.md) | [NieR_RU_Voice.zip](https://github.com/oleksandr-kupenko/nier-automata-voiceover/releases/latest/download/NieR_RU_Voice.zip) |
 
-**Listen first** (about 26 seconds each):
-
-| | 2B and 9S | A2 and Pod 042 |
-|---|---|---|
-| Ukrainian | [play](https://github.com/oleksandr-kupenko/nier-automata-voiceover/raw/main/samples/uk-2b-9s.mp3) | [play](https://github.com/oleksandr-kupenko/nier-automata-voiceover/raw/main/samples/uk-a2-pod042.mp3) |
-| Russian | [play](https://github.com/oleksandr-kupenko/nier-automata-voiceover/raw/main/samples/ru-2b-9s.mp3) | [play](https://github.com/oleksandr-kupenko/nier-automata-voiceover/raw/main/samples/ru-a2-pod042.mp3) |
+**Listen first:** [samples in Ukrainian and Russian](https://oleksandr-kupenko.github.io/nier-automata-voiceover/), about 26 seconds each.
 
 ## Contents
 
@@ -81,7 +76,7 @@ If anything fails or you cancel, the game stays as it was.
 | [ukrainian](ukrainian) | Ukrainian speech package and instructions |
 | [russian](russian) | Russian speech package and instructions |
 | [installer](installer) | Installer source code (Go, no dependencies) |
-| [samples](samples) | Short examples of the finished mix, with the original voices underneath |
+| [docs](docs) | Page with short samples of the finished mix |
 | [AGENTS.md](AGENTS.md) | Installation steps for AI agents |
 | [decoder](decoder) | [vgmstream](https://github.com/vgmstream/vgmstream) builds used to read the game's audio |
 
