@@ -1,13 +1,13 @@
 # NieR:Automata voice-over: Ukrainian and Russian
 
+## ▶ [Listen to the samples](https://oleksandr-kupenko.github.io/nier-automata-voiceover/)
+
 AI voice-over for the PC (Steam) version of NieR:Automata. The new voices play **over the original English ones**, which stay quietly audible, so you still hear how the actors performed the scene.
 
-| Language | Instructions | Download |
-|---|---|---|
-| Ukrainian / Українська | [ukrainian/README.md](ukrainian/README.md) | [NieR_UA_Voice.zip](https://github.com/oleksandr-kupenko/nier-automata-voiceover/releases/latest/download/NieR_UA_Voice.zip) |
-| Russian / Русский | [russian/README.md](russian/README.md) | [NieR_RU_Voice.zip](https://github.com/oleksandr-kupenko/nier-automata-voiceover/releases/latest/download/NieR_RU_Voice.zip) |
-
-**Listen first:** [samples in Ukrainian and Russian](https://oleksandr-kupenko.github.io/nier-automata-voiceover/), about 26 seconds each.
+| Language | Listen | Instructions | Download |
+|---|---|---|---|
+| Ukrainian / Українська | [▶ Послухати](https://oleksandr-kupenko.github.io/nier-automata-voiceover/#uk) | [ukrainian/README.md](ukrainian/README.md) | [NieR_UA_Voice.zip](https://github.com/oleksandr-kupenko/nier-automata-voiceover/releases/latest/download/NieR_UA_Voice.zip) |
+| Russian / Русский | [▶ Послушать](https://oleksandr-kupenko.github.io/nier-automata-voiceover/#ru) | [russian/README.md](russian/README.md) | [NieR_RU_Voice.zip](https://github.com/oleksandr-kupenko/nier-automata-voiceover/releases/latest/download/NieR_RU_Voice.zip) |
 
 ## Contents
 
