@@ -10,7 +10,7 @@ RUN = '''#!/bin/bash
 # Linux / Steam Deck: opens a terminal when started by double click.
 cd "$(dirname "$(readlink -f "$0")")" || exit 1
 chmod +x nier-voice-linux decoder/linux/vgmstream-cli 2>/dev/null
-if [ ! -t 0 ] && [ -z "$NIERVOICE_TERM" ]; then
+if [ $# -eq 0 ] && [ ! -t 0 ] && [ -z "$NIERVOICE_TERM" ]; then
   export NIERVOICE_TERM=1
   for t in "konsole -e" "gnome-terminal --wait --" "ptyxis --" "xfce4-terminal -x" "xterm -e"; do
     command -v "${t%% *}" >/dev/null && exec $t "$PWD/install-linux.sh"

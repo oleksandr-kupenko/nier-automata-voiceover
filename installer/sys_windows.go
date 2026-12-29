@@ -312,7 +312,21 @@ func modernLook() {
 	}
 }
 
+// silent tells whether the program was started with -do install or -do remove, without the window.
+func silent() bool {
+	for _, a := range os.Args[1:] {
+		if a = strings.TrimLeft(a, "-"); a == "do" || strings.HasPrefix(a, "do=") {
+			return true
+		}
+	}
+	return false
+}
+
 func main() {
+	if silent() {
+		cli()
+		return
+	}
 	runtime.LockOSThread()
 	u := app
 	user.NewProc("SetProcessDPIAware").Call()
