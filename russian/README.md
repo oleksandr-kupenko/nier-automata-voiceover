@@ -48,5 +48,5 @@
 
 ## Использовано
 
-- [Silero Models](https://github.com/snakers4/silero-models) (CC BY-NC): синтез русской речи
+- [Silero Models](https://github.com/snakers4/silero-models) (CC BY-NC-SA 4.0): синтез русской речи
 - [vgmstream](https://github.com/vgmstream/vgmstream): чтение звука игры

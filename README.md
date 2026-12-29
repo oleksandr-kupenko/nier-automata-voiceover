@@ -87,7 +87,7 @@ The archives appear in `dist`.
 ## Credits and terms
 
 - Ukrainian speech: [HolosTTS](https://huggingface.co/patriotyk/HolosTTS) by patriotyk, with ukrainian-word-stress and ipa-uk
-- Russian speech: [Silero Models](https://github.com/snakers4/silero-models), CC BY-NC
+- Russian speech: [Silero Models](https://github.com/snakers4/silero-models), CC BY-NC-SA 4.0
 - Audio decoding: [vgmstream](https://github.com/vgmstream/vgmstream), see [COPYING](decoder/windows/COPYING)
 
 This is a free, unofficial fan project, not affiliated with Square Enix or PlatinumGames. NieR:Automata belongs to its owners. The voice packages are for non-commercial use only: please do not sell them. If you hold rights to something here and object to its use, open an issue.
