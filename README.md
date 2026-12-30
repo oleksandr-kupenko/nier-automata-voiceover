@@ -94,7 +94,7 @@ The archives appear in `dist`.
 
 The voices come from simple models that run on a home PC, so do not expect studio acting.
 
-Much livelier voices are within reach with models like Gemini. The script is about 3.5 hours of speech, or roughly 300 thousand audio tokens. At the price of Gemini 3.8 Flash TTS from January 1, 2027 ($18 per million audio tokens) one full pass costs about $6; retakes add to that. With voices picked or created to fit each character, the result can come close to professional voice actors.
+Much livelier voices are within reach with models like Gemini. The script is about 3.8 hours of speech, or roughly 340 thousand audio tokens. At the price of Gemini 3.8 Flash TTS from January 1, 2027 ($18 per million audio tokens) one full pass costs about $6; retakes add to that. With voices picked or created to fit each character, the result can come close to professional voice actors.
 
 ## Status and known limits
 
